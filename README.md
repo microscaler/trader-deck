@@ -71,10 +71,26 @@ Notes:
 - Some Prusa pages mark Galaxy Black PLA as discontinued in the non-NFC spool. Any 1.75 mm PLA or PETG works.
 - The foot recesses in `bottom_shell` are 11.6 mm across to take the SJ5003.
 
+## Buying in Europe (fewest vendors)
+Checked by web search on 2026-12-02. Four orders cover almost everything; three parts have no European source I could confirm. Rows marked "not checked" are things that shop very likely stocks but that I did not find a product page for.
+
+| Order | Vendor | What to buy there |
+|---|---|---|
+| 1 | [splitkb.com](https://splitkb.com/collections/keyboard-parts) (Netherlands) | [Kailh hot-swap sockets, pack of 50](https://splitkb.com/products/kailh-hotswap-sockets); [SK6812MINI-E LEDs](https://splitkb.com/products/sk6812mini-e-rgb-leds) (check the pack size covers 17); SMD diodes (SOD-123, in their catalogue); [Alps EC11 encoder](https://splitkb.com/collections/keyboard-parts/products/industrial-rotary-encoder) (D-shaft; confirm it has the push switch and a 20 mm shaft); [Gateron MX switches](https://splitkb.com/collections/switches-and-keycaps), sold singly |
+| 2 | [Botland](https://botland.store/) (Poland) | [RP2040-Zero](https://botland.store/rp2040-microcontroller-boards/20536-rp2040-zero-rp2040-microcontroller-board-mini-version-waveshare-20187-5904422381561.html); [Kapton tape 10 mm](https://botland.store/kapton-tapes/5539-kapton-tape-10mm-5904422349523.html). Not checked: 10 uF 0805 capacitors, 2.54 mm pin header, M2 x 8 self-tapping screws, stick-on feet, USB-C cable, PLA and clear filament. Botland is also an Adafruit distributor, so ask for the relegendable keycaps (Adafruit 5039, two packs) |
+| 3 | [Open Electronics / Futura](https://oe2.open-electronics.org/?p=42977) (Italy) | 2.08 in SH1122 OLED, 70.5 x 22.5 mm board |
+| 4 | [AISLER](https://aisler.net/products/boards) (Germany/Netherlands) | The PCB, minimum 3 boards. Upload `gerber/` or `kicad/pw-deck.kicad_pcb`. Before paying, check their design rules against this board: 0.20 mm clearance, 0.6/0.3 mm vias, the 17 milled LED windows and the two encoder slots |
+
+Fallbacks and gaps:
+- Relegendable 1u keycaps: [Opencircuit](https://opencircuit.shop/product/relegendable-plastic-keycaps-mx-compatible) (Netherlands) lists the Adafruit pack, shipped from an external warehouse in 10 to 12 days. That would be a fifth vendor.
+- Encoder, exact part: [RS](https://ie.rs-online.com/web/p/mechanical-rotary-encoders/7295589) stocks the Alps EC11E15244G1 if the splitkb one differs.
+- Feet: [Buerklin](https://www.buerklin.com/en/self-adhesive-housing-bumper/p/20h175) (Germany) has the 3M SJ5003 if Botland has nothing 11 mm.
+- Not found in Europe: a single 2u keycap, and a plate-mount 2u stabiliser. splitkb sells a [PCB-mount 2u stabiliser](https://splitkb.com/products/cherry-2u-pcb-mount-stabilizer); using it means adding four holes to the board and re-routing.
+
 ## Printed parts (already in print orientation)
 | File | Size mm | Volume cm3 |
 |---|---|---|
-| stl/pw-deck-bottom_shell.stl | 94.4 x 122.4 x 20.6 | 44.7 |
+| stl/pw-deck-bottom_shell.stl | 94.4 x 122.4 x 20.6 | 44.6 |
 | stl/pw-deck-switch_plate.stl | 89.1 x 86.0 x 25.7 | 7.8 |
 | stl/pw-deck-deck.stl | 89.1 x 32.2 x 10.2 | 5.0 |
 | stl/pw-deck-flatten_guard.stl | 40.7 x 25.9 x 25.5 | 4.4 |
